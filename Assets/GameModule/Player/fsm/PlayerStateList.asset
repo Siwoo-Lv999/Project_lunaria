@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc0eb891568a4644b60abde989e90ba5, type: 3}
+  m_Name: PlayerStateList
+  m_EditorClassIdentifier: Assembly-CSharp::Code.Systems.fsmSystem.StateListSO
+  states:
+  - {fileID: 11400000, guid: bccf50e4b3073d044b35448a6896e038, type: 2}
+  - {fileID: 11400000, guid: 7dea26e491225154fb712d4e3e4e11ca, type: 2}
+  - {fileID: 11400000, guid: adbbc1cf8c158ad4fb75b203736388f6, type: 2}
